@@ -1,0 +1,4 @@
+When using JS, there may be problems when calculating floats AKA floating points integers.
+    > The solution is to add the total first and then divide it.
+    And you can use the round funtion which is:
+    Math.round(...)
